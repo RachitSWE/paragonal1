@@ -8,11 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2000&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer;Discord+Bot+Developer;High+School+Student" alt="Typing SVG" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Gender-Male-FF69B4?style=for-the-badge" alt="Gender"/>
-  <img src="https://img.shields.io/badge/Pronouns-He%2FHim-FFB6C1?style=for-the-badge" alt="Pronouns"/>
-  <img src="https://img.shields.io/badge/Education-High%20School-FF69B4?style=for-the-badge" alt="Education"/>
-</p>
 
 ---
 
