@@ -13,8 +13,7 @@
 
 ### 🎀 About Me
 
-I am a passionate developer dedicated to building beautiful web applications and engaging Discord bots! When I'm not coding, I'm exploring new frameworks and improving my full-stack skills. 
-
+I am a passionate developer dedicated to building beautiful web applications and engaging Discord bots! 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </p>
