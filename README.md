@@ -64,10 +64,3 @@ I am a passionate developer dedicated to building beautiful web applications and
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=paragonal1&show_icons=true&bg_color=FFFFFF&title_color=FF69B4&text_color=FF69B4&icon_color=FFB6C1&border_color=FFB6C1" alt="GitHub stats" /><br>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=paragonal1&layout=compact&bg_color=FFFFFF&title_color=FF69B4&text_color=FF69B4&icon_color=FFB6C1&border_color=FFB6C1" alt="Top Langs" /><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paragonal1&fire=FF69B4&ring=FFB6C1&currStreakLabel=FF69B4&currStreakNum=FFB6C1&sideNums=FF69B4&sideLabels=FFB6C1&dates=FF69B4&background=FFFFFF&border=FFB6C1" alt="GitHub Streak" />
-</p>
