@@ -43,24 +43,4 @@ I am a passionate developer dedicated to building beautiful web applications and
 
 ---
 
-### 💻 Projects & Contributions
-
-<table>
-  <tr>
-    <td>
-      <h3>🌸 Project Name</h3>
-      <p><strong>Status:</strong> 🛠️ Work in Progress | <strong>Role:</strong> Lead Developer</p>
-      <p>A beautiful full-stack web application with dynamic animations and an engaging user interface. Built with Next.js </p>
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <h3>🤖 Custom Discord Bot</h3>
-      <p><strong>Status:</strong> ✅ Completed | <strong>Role:</strong> Creator</p>
-      <p>An interactive and engaging Discord bot built using Discord.js. Features fun commands, moderation tools </p>
-    </td>
-  </tr>
-</table>
-
----
 
