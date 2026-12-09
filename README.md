@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/dragon-banner.png" alt="Paragonal Dragon Red Banner" width="100%" />
+  <img src="./assets/dragon-banner.png" alt="Paragonal Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=1100&color=E50914&center=true&vCenter=true&width=520&lines=UI+Designer;Node.js+%26+TypeScript+Developer;Discord+Bot+Developer;Frontend+Dev+%40+RNG" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=1100&color=E50914&center=true&vCenter=true&width=520&lines=UI+Designer;Node.js+%26+TypeScript+Developer;Discord+Bot+Developer;" alt="Typing" />
 </p>
 
 <p align="center">
@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -53,7 +53,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -65,7 +65,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+  <img src="./assets/dragon-divider.svg" alt="Divider" width="100%" />
 </p>
 
 <p align="center">
@@ -75,5 +75,5 @@
 </p>
 
 <p align="center">
-  <img src="./assets/dragon-footer.svg" alt="Dragon Red Footer" width="100%" />
+  <img src="./assets/dragon-footer.svg" alt="Footer" width="100%" />
 </p>
