@@ -1,46 +1,79 @@
-# 🌸 Hi there, I'm Paragonal! 🌸
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=FFB6C1&height=200&section=header&text=Paragonal%20|%20Developer&fontSize=50&fontColor=FFFFFF&animation=twinkling" alt="Paragonal's Banner" />
+  <img src="./assets/dragon-banner.png" alt="Paragonal Dragon Red Banner" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2000&pause=1000&color=FF69B4&center=true&vCenter=true&width=435&lines=Full+Stack+Web+Developer;Discord+Bot+Developer;High+School+Student" alt="Typing SVG" />
-</p>
-
-
----
-
-### 🎀 About Me
-
-I am a passionate developer dedicated to building beautiful web applications and engaging Discord bots! 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
-</p>
-
-* 💻 **What I do:** Full Stack Web Development and Discord Bot Development
-
----
-
-### 💖 Languages & Tools
-
-<p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-FFB6C1?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-FF69B4?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/HTML5-FFB6C1?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-FF69B4?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/Python-FFB6C1?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=21&duration=2600&pause=1100&color=E50914&center=true&vCenter=true&width=520&lines=UI+Designer;Node.js+%26+TypeScript+Developer;Discord+Bot+Developer;Frontend+Dev+%40+RNG" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-FF69B4?style=for-the-badge&logo=react&logoColor=white" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-FFB6C1?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Express.js-FF69B4?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-  <img src="https://img.shields.io/badge/MongoDB-FFB6C1?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/Discord.js-FF69B4?style=for-the-badge&logo=discord&logoColor=white" alt="Discord.js" />
-  <img src="https://img.shields.io/badge/Git-FFB6C1?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <a href="https://github.com/paragonal1">
+    <img src="./assets/btn-github-main.svg" alt="GitHub paragonal1" height="44" />
+  </a>
 </p>
 
----
+<p align="center">
+  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+</p>
 
+<p align="center">
+  <img src="./assets/card-about.svg" alt="About Me" width="100%" />
+</p>
 
+<p align="center">
+  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/card-skills.svg" alt="Skills and Stack" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/bar-projects.svg" alt="Projects" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/card-proj-bots.svg" alt="10+ Discord Bots" width="48.5%" />
+  &nbsp;
+  <a href="https://github.com/ImageRushMain/ImageRush">
+    <img src="./assets/card-proj-imagerush.svg" alt="ImageRush" width="48.5%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/card-proj-tift.svg" alt="TIFT Study Corner" width="48.5%" />
+  &nbsp;
+  <a href="https://discord.gg/rednecks">
+    <img src="./assets/card-proj-rng.svg" alt="RNG Rednecks Gaming" width="48.5%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/bar-activity.svg" alt="GitHub Activity" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=paragonal1&background=0A0103&border=8B0000&stroke=450006&ring=D90429&fire=FF2400&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=E50914&sideLabels=EAE4E4&dates=A39A9A&border_radius=10" alt="Paragonal Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="./assets/dragon-divider.svg" alt="Dragon Crest Divider" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://discord.com">
+    <img src="./assets/card-connect.svg" alt="Connect - Discord paragonal1" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/dragon-footer.svg" alt="Dragon Red Footer" width="100%" />
+</p>
