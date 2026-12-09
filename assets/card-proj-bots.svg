@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 442 214" width="442" height="214" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110204" />
+      <stop offset="55%" stop-color="#080102" />
+      <stop offset="100%" stop-color="#140205" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080102" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#7A000A" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#D90429" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF2400" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D90429" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="439" height="211" rx="12" fill="url(#bgCard)" />
+  <rect x="1.5" y="1.5" width="439" height="211" rx="12" fill="url(#topGlow)" />
+  <rect x="1.5" y="1.5" width="439" height="211" rx="12" stroke="url(#borderRim)" stroke-width="1.5" />
+  <rect x="44" y="1.5" width="353" height="1.5" fill="url(#topHighlight)" />
+
+  <!-- Subtle corner brackets -->
+  <path d="M12 22V12H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M420 12H430V22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M12 192V202H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M420 202H430V192" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+
+  
+  <!-- Top miniature wireframe banner inside card -->
+  <rect x="16" y="16" width="410" height="58" rx="7" fill="#060102" stroke="#590008" stroke-width="1" />
+  <g transform="translate(16, 16)">
+    
+    <path d="M120 29H156M254 29H290" stroke="#D90429" stroke-width="1.3" stroke-dasharray="3 3" />
+    <rect x="64" y="13" width="56" height="32" rx="6" fill="#140204" stroke="#8B0000" stroke-width="1" />
+    <circle cx="92" cy="25" r="5" fill="#2A0307" stroke="#D90429" stroke-width="1" />
+    <circle cx="90" cy="25" r="1.1" fill="#FFFFFF" /><circle cx="94" cy="25" r="1.1" fill="#FFFFFF" />
+    <rect x="78" y="35" width="28" height="3" rx="1.5" fill="#D90429" />
+
+    <rect x="156" y="8" width="98" height="42" rx="6" fill="#110204" stroke="#B80015" stroke-width="1.1" />
+    <rect x="156" y="8" width="3.5" height="42" rx="1.5" fill="#E50914" />
+    <rect x="167" y="15" width="46" height="5" rx="2" fill="#F3EEE8" opacity="0.9" />
+    <rect x="167" y="24" width="74" height="3.5" rx="1.5" fill="#7A000A" />
+    <rect x="167" y="34" width="32" height="10" rx="3" fill="#9E0012" />
+    <rect x="204" y="34" width="32" height="10" rx="3" fill="#240307" stroke="#7A000A" stroke-width="0.9" />
+
+    <rect x="290" y="13" width="56" height="32" rx="6" fill="#140204" stroke="#8B0000" stroke-width="1" />
+    <rect x="299" y="20" width="38" height="4" rx="2" fill="#D90429" />
+    <rect x="299" y="28" width="26" height="3" rx="1.5" fill="#EAE4E4" opacity="0.6" />
+    <rect x="299" y="35" width="32" height="3" rx="1.5" fill="#7A000A" />
+    
+  </g>
+
+  <!-- Title -->
+  <text x="22" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">10+ Discord Bots</text>
+
+  <!-- Description lines -->
+  <text x="22" y="114" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#C9C0C0">Built over 10 Discord bots using Node.js and Discord.js</text>
+  <text x="22" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#C9C0C0">with custom V2 embeds, leveling and economy systems,</text>
+  <text x="22" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#C9C0C0">automoderation, with dashboard connectivity.</text>
+
+
+
+</svg>

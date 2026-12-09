@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 52" width="900" height="52" fill="none">
+  <defs>
+    <linearGradient id="bgCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#110204" />
+      <stop offset="55%" stop-color="#080102" />
+      <stop offset="100%" stop-color="#140205" />
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="65%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#080102" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="borderRim" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#7A000A" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#D90429" stop-opacity="0.85" />
+    </linearGradient>
+    <linearGradient id="topHighlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0" />
+      <stop offset="50%" stop-color="#FF2400" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#D90429" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="49" rx="12" fill="url(#bgCard)" />
+  <rect x="1.5" y="1.5" width="897" height="49" rx="12" fill="url(#topGlow)" />
+  <rect x="1.5" y="1.5" width="897" height="49" rx="12" stroke="url(#borderRim)" stroke-width="1.5" />
+  <rect x="90" y="1.5" width="720" height="1.5" fill="url(#topHighlight)" />
+
+  <!-- Subtle corner brackets -->
+  <path d="M12 22V12H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M878 12H888V22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M12 30V40H22" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+  <path d="M878 40H888V30" stroke="#FF2400" stroke-width="1.4" opacity="0.75" />
+
+  
+  <rect x="30" y="16" width="4" height="20" rx="2" fill="#E50914" />
+  <text x="44" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#F3EEE8" letter-spacing="1.8">GITHUB ACTIVITY</text>
+  <path d="M842 26 L856 26 M862 22 L866 26 L862 30 L858 26 Z" stroke="#D90429" fill="#D90429" stroke-width="1.2" />
+
+</svg>
